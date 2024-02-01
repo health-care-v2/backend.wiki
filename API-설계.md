@@ -17,9 +17,9 @@
 `POST v2/patients/users/email/login` - 이메일 로그인 <br>
 `DELETE v2/patients/users` - 회원탈퇴 <br>
 
-## 코드<br>
-- `POST v2/patients/code` - 코드 연결 <br>
-- `DELETE v2/patients/code` - 코드 연결 해제 <br>
+- 코드<br>
+`POST v2/patients/code` - 코드 연결 <br>
+`DELETE v2/patients/code` - 코드 연결 해제 <br>
 
 ## 예약<br>
 - `POST v2/patients/reservations` - 예약 하기
