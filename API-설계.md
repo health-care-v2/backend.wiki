@@ -12,7 +12,6 @@
 `POST v2/patients/users/email/login` - 이메일 로그인 <br>
 `DELETE v2/patients/users` - 회원탈퇴 <br>
 
----
 ## 코드<br>
 `GET v2/doctors/code-doctors` - 코드 번호 발급(의사) <br>
 `DELETE v2/doctors/code-doctors` - 코드 번호 지우기(의사) <br>
