@@ -12,13 +12,13 @@
 `POST v2/patients/users/email/login` - 이메일 로그인 <br>
 `DELETE v2/patients/users` - 회원탈퇴 <br>
 
-## 코드<br> - <이대영>
+## 코드 - <이대영>
 `GET v2/code-doctors` - 코드 번호 발급(의사) <br>
 `DELETE v2/code-doctors` - 코드 번호 지우기(의사) <br>
 `POST v2/code-patients` - 코드 연결(환자) <br>
 `DELETE v2/code-patients` - 코드 연결 해제(환자) <br>
 
-## 예약<br> - <강경민>
+## 예약 - <강경민>
 - `POST v2/reservations` - 예약 하기
 - `PUT v2/reservations` - 예약 변경
 - `DELETE v2/reservations` - 예약 취소
