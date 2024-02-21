@@ -1,16 +1,16 @@
 ## 의사 - <문창호>
 - 회원<br>
-`POST v2/doctors/users/signup` - 회원가입 <br>
-`GET v2/doctors/users/email/verify/{code}` - 이메일 인증 <br>
-`POST v2/doctors/users/email/login` - 이메일 로그인 <br>
-`DELETE v2/doctors/users` - 회원탈퇴 <br>
+`POST v2/doctors/signup` - 회원가입 <br>
+~~`GET v2/doctors/email/verify/{code}` - 이메일 인증~~ <br>
+`POST v2/doctors/login` - 이메일 로그인 <br>
+`DELETE v2/doctors` - 회원탈퇴 <br>
 
 ## 환자 - <문창호>
 - 회원<br>
-`POST v2/patients/users/signup` - 회원가입 <br>
-`GET v2/patients/users/email/verify/{code}` - 이메일 인증 <br>
-`POST v2/patients/users/email/login` - 이메일 로그인 <br>
-`DELETE v2/patients/users` - 회원탈퇴 <br>
+`POST v2/patients/signup` - 회원가입 <br>
+~~`GET v2/patients/email/verify/{code}` - 이메일 인증~~ <br>
+`POST v2/patients/login` - 이메일 로그인 <br>
+`DELETE v2/patients/` - 회원탈퇴 <br>
 
 ## 코드 - <이대영>
 `GET v2/code-doctors` - 코드 번호 발급(의사) <br>
