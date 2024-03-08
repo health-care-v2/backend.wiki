@@ -40,7 +40,7 @@
 
 ## 일기 - <문창호>
 - `POST v2/diaries` - 일기 작성
-- `PUT v2/diaries` - 일기 수정
+- `PUT v2/diaries/{diaryId}` - 일기 수정
 - `DELETE v2/diaries` - 일기 삭제
 - `GET v2/diaries` - 전체 일기 조회 (public 전체)
 - `GET v2/diaries` 의사가 본인 환자 일기 조회
