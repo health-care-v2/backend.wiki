@@ -43,6 +43,7 @@
 - `PUT v2/diaries/{diaryId}` - 일기 수정
 - `DELETE v2/diaries/{diaryId}` - 일기 삭제
 - `GET v2/diaries` - 전체 일기 조회 (public 전체)
+- `GET v2/diaries/{diaryId}` - 특정 일기 조회
 - `GET v2/diaries/special` 의사가 본인 환자 일기 조회
 
 ## 약 - <강경민>
@@ -50,7 +51,7 @@
 - `GET v2/medicines?name=알프람` - 약 조회 (약 이름)
 
 ## 좋아요 - <문창호>
-- `GET v2/wishes` 좋아요 등록
-- `DELETE v2/wishes` 좋아요 삭제
+- `GET v2/wishes/{diaryId}` 좋아요 등록
+- `DELETE v2/wishes/{diaryId}` 좋아요 삭제
 
 
